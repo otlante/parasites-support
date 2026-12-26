@@ -7,7 +7,7 @@
 Страницы:
 
 - `index.html` — страница поддержки: контакты, частые вопросы, ссылки;
-- `privacy.html` — политика конфиденциальности: https://parasites.otlante.me/privacy.html;
+- `privacy.html` — политика конфиденциальности: https://parasites.otlante.me/privacy (старый адрес `/privacy.html` перенаправляет туда же);
 - `style.css`, `icon.png`, `favicon.png` — оформление.
 
 Сообщения об ошибках и вопросы по приложению принимаются на [viktortheprogrammer@gmail.com](mailto:viktortheprogrammer@gmail.com). Если вопрос о карточке, укажите её название и номера страниц PDF, которые показаны внизу карточки.
