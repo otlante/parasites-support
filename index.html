@@ -3,18 +3,103 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Поддержка приложения Паразитология для iPhone">
+  <meta name="description" content="Поддержка приложения «Паразитология» для iPhone: контакты разработчика, частые вопросы и политика конфиденциальности.">
+  <meta name="theme-color" content="#17352f" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f1e8" media="(prefers-color-scheme: light)">
   <title>Поддержка · Паразитология</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <p class="label">Приложение для iPhone</p>
-    <h1>Паразитология</h1>
-    <p>Офлайн-справочник с каталогом, заучиванием, избранным и личными заметками. Требуется iOS 18.0 или новее.</p>
-    <h2>Поддержка</h2>
-    <p>Сообщения об ошибках и вопросы по приложению можно отправить на <a href="mailto:hello@otlante.me">hello@otlante.me</a>. Если вопрос о карточке, укажите её название или страницы, которые указаны внизу.</p>
-    <p><a href="privacy.html">Политика конфиденциальности</a></p>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./" aria-label="Паразитология — поддержка">
+        <img src="icon.png" width="36" height="36" alt="">
+        <span>Паразитология</span>
+      </a>
+      <nav aria-label="Разделы сайта">
+        <a href="#support">Поддержка</a>
+        <a href="#faq">Вопросы</a>
+        <a href="privacy.html">Конфиденциальность</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <img class="app-icon" src="icon.png" width="96" height="96" alt="Значок приложения «Паразитология»">
+      <p class="eyebrow">Приложение для iPhone</p>
+      <h1 id="title">Паразитология</h1>
+      <p class="lead">Учебный справочник для студентов: 70 карточек по простейшим, гельминтам и членистоногим, режим заучивания, избранное и личные заметки. Работает офлайн с первого запуска, без учётной записи, рекламы и аналитики.</p>
+      <p class="meta">iOS 18.0 или новее&nbsp;· iPhone&nbsp;· офлайн</p>
+    </section>
+
+    <section class="card" id="support" aria-labelledby="support-title">
+      <h2 id="support-title">Поддержка</h2>
+      <p>Вопросы, сообщения об ошибках и пожелания присылайте на <a href="mailto:viktortheprogrammer@gmail.com?subject=%D0%9F%D0%B0%D1%80%D0%B0%D0%B7%D0%B8%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%3A%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8E">viktortheprogrammer@gmail.com</a>. Отвечает разработчик приложения.</p>
+      <p>Чтобы ответить точнее и быстрее, укажите:</p>
+      <ul class="ticks">
+        <li>модель iPhone и версию iOS;</li>
+        <li>название карточки и номера страниц, указанные внизу карточки;</li>
+        <li>что вы делали и что ожидали увидеть;</li>
+        <li>скриншот, если он помогает описать проблему.</li>
+      </ul>
+      <p class="hint">Письма обрабатываются вручную. Ответ обычно приходит в течение нескольких рабочих дней.</p>
+    </section>
+
+    <section class="card" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Частые вопросы</h2>
+
+      <details>
+        <summary>Нужен ли интернет для работы приложения?</summary>
+        <p>Нет. Каталог, карточки, страницы встроенного PDF, избранное и заметки доступны без сети с первого запуска. Приложение не загружает материалы из интернета.</p>
+      </details>
+
+      <details>
+        <summary>Где хранятся избранное и заметки?</summary>
+        <p>Только на вашем iPhone. Они переживают перезапуск приложения и его обновление. Удаление приложения удаляет эти данные с устройства; перенос между устройствами в этой версии не предусмотрен.</p>
+      </details>
+
+      <details>
+        <summary>Как работает режим заучивания?</summary>
+        <p>После включения переключателя «Заучивание» содержимое каждого раздела закрывается частицами. Коснитесь блока, чтобы раскрыть только его. Кнопка «Скрыть ответы» в верхней панели закрывает ответы снова, а переход к другой карточке сохраняет режим и скрывает текст.</p>
+      </details>
+
+      <details>
+        <summary>Что означают номера страниц внизу карточки?</summary>
+        <p>Это страницы исходного учебника в приложенном PDF. Нажатие на ссылку открывает соответствующие страницы, чтобы сверить текст таблицы и подписи с первоисточником.</p>
+      </details>
+
+      <details>
+        <summary>Заметку можно перенести на другое устройство?</summary>
+        <p>Нет, заметка хранится локально и связана с карточкой по её постоянному идентификатору. Скопировать текст можно вручную из редактора заметки.</p>
+      </details>
+
+      <details>
+        <summary>Нашёл неточность или опечатку в материале</summary>
+        <p>Напишите на <a href="mailto:viktortheprogrammer@gmail.com?subject=%D0%9F%D0%B0%D1%80%D0%B0%D0%B7%D0%B8%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%3A%20%D0%BD%D0%B5%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B2%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D0%B5">viktortheprogrammer@gmail.com</a>, указав название карточки, номер страницы PDF и что именно кажется неверным. Мы сверим фрагмент с учебником.</p>
+      </details>
+    </section>
+
+    <section class="links" aria-label="Полезные ссылки">
+      <a class="link-card" href="privacy.html">
+        <span class="link-title">Политика конфиденциальности</span>
+        <span class="link-note">Какие данные хранит приложение и как их удалить</span>
+      </a>
+      <a class="link-card" href="mailto:viktortheprogrammer@gmail.com?subject=%D0%9F%D0%B0%D1%80%D0%B0%D0%B7%D0%B8%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%3A%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8E">
+        <span class="link-title">Написать в поддержку</span>
+        <span class="link-note">viktortheprogrammer@gmail.com</span>
+      </a>
+    </section>
   </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <p>© 2026 Паразитология</p>
+      <p><a href="privacy.html">Конфиденциальность</a></p>
+    </div>
+  </footer>
 </body>
 </html>
