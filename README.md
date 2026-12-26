@@ -2,12 +2,12 @@
 
 «Паразитология» — офлайн-справочник для iPhone: 70 карточек по простейшим, гельминтам и членистоногим, режим заучивания, избранное и личные заметки. Требуется iOS 18.0 или новее.
 
-Сайт опубликован по адресу: **https://support.otlante.me/**
+Сайт опубликован по адресу: **https://parasites.otlante.me/**
 
 Страницы:
 
 - `index.html` — страница поддержки: контакты, частые вопросы, ссылки;
-- `privacy.html` — политика конфиденциальности: https://support.otlante.me/privacy.html;
+- `privacy.html` — политика конфиденциальности: https://parasites.otlante.me/privacy.html;
 - `style.css`, `icon.png`, `favicon.png` — оформление.
 
 Сообщения об ошибках и вопросы по приложению принимаются на [viktortheprogrammer@gmail.com](mailto:viktortheprogrammer@gmail.com). Если вопрос о карточке, укажите её название и номера страниц PDF, которые показаны внизу карточки.
@@ -16,4 +16,4 @@
 
 ## Публикация
 
-Сайт размещён на сервере `senko` в каталоге `/var/www/parasites-support` и отдаётся Caddy по адресу `support.otlante.me` (DNS-запись A в Cloudflare, режим DNS only). Остальные сайты на сервере (`notes.otlante.me`, `studio.otlante.me`) и VPN-служба не изменяются: добавляется только отдельный блок сайта в Caddyfile.
+Сайт размещён на сервере `senko` в каталоге `/var/www/parasites-support` и отдаётся Caddy по адресу `parasites.otlante.me` (DNS-запись A в Cloudflare, режим DNS only). Остальные сайты на сервере (`notes.otlante.me`, `studio.otlante.me`) и VPN-служба не изменяются: добавлен только отдельный блок сайта в Caddyfile.

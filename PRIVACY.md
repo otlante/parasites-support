@@ -1,6 +1,6 @@
 # Политика конфиденциальности
 
-Редакция от 26 декабря 2026 года. Опубликована на https://support.otlante.me/privacy.html
+Редакция от 26 декабря 2026 года. Опубликована на https://parasites.otlante.me/privacy.html
 
 ## Коротко
 
